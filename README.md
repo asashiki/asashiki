@@ -12,3 +12,14 @@
 
 <br><br>
 </div>
+
+做一些自己真的会用的东西：MCP 工具、AI 创作流程，以及 Galgame 化的个人网站。
+
+## 值得先看
+
+| 项目 | 一句话说明 |
+|---|---|
+| [MCP Switch](https://github.com/asashiki/mcp-switch) | 把本地和远程 MCP 汇总成 ChatGPT、Claude 可连接的一个安全端点。 |
+| [The Lonely Sea](https://github.com/asashiki/The-Lonely-Sea) | 把个人博客、文章和日记做成可以游玩的 Galgame 世界。 |
+| [X2Video](https://github.com/asashiki/X2Video) | 从一句内容目标出发，生成可审查、可局部重做的竖屏视频成品包。 |
+| [waifu-terminal](https://github.com/asashiki/waifu-terminal) | 每开一个 Windows Terminal 标签页，就换一位不挡文字的新角色。 |
