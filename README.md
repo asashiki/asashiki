@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/asashiki/asashiki-design/9a9a999bad92abc07392eca383205745fca40682/assets/brand/asashiki-mark-color-t.png" alt="Asashiki" width="112">
+<a href="https://github.com/asashiki/aroha"><img src="https://raw.githubusercontent.com/asashiki/aroha/2d8d7ad6161de2714bce27cace2f1c9a526bce2b/App/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" alt="Aroha" width="88" height="88"></a>
 
-# 浅仪式 · Asashiki
+## Aroha · 在 Mac 上看番
 
-*“3G爷爷……不要吃我……呜呜……”*
+我是浅仪式，最近主要在做 **[Aroha](https://github.com/asashiki/aroha)**，一款 macOS 原生影音播放器。
 
-<a href="https://asashiki.com"><img alt="Website" src="https://img.shields.io/badge/Website-asashiki.com-e85d97?style=for-the-badge&labelColor=221f26"></a>
-<a href="https://x.com/asashiki_"><img alt="X" src="https://img.shields.io/badge/X-%40asashiki__-221f26?style=for-the-badge&logo=x&logoColor=white"></a>
-<a href="https://github.com/asashiki"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-asashiki-221f26?style=for-the-badge&logo=github&logoColor=white"></a>
+接上 Emby、Jellyfin 或 Plex，开着弹幕追番，看完一集自动同步 Bangumi 进度。<br>重温老番时，Aroha 会记住你给每部番调好的超分和补帧设置。
 
-<br><br>
+**[aroha.win](https://aroha.win/)**　·　[播放器源码](https://github.com/asashiki/aroha)　·　[动画增强引擎](https://github.com/asashiki/aroha-anime-engine)
+
+<sub>Asashiki　·　<a href="https://x.com/asashiki_">X / @asashiki_</a></sub>
+
 </div>
